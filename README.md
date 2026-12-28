@@ -5,3 +5,6 @@ This is a collection of nix expressions for various applications we use. Current
 ## Usage
 
 - Adding this repo as a flake input provides a default package that will install all applications. Each application can be individually installed/run by referencing their provided packages (ex. to run one `nix run github:ccoverstreet/DISMAT-Nix#RMCProfile`).
+- A quick way to install all applications is to add this flake to your nix profile.
+  - `nix profile add github:ccoverstreet/DISMAT-Nix`
+  - This will add all applications to your nix profile and PATH
