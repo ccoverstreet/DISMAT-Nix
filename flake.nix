@@ -23,13 +23,8 @@
           VESTA = pkgs.callPackage ./VESTA/default.nix { nixpkgs-2605 = inputs.nixpkgs-2605; };
         };
       in
-      {
-        Dioptas = apps.Dioptas;
-        RMCProfile = apps.RMCProfile;
-        GSAS-II = apps.GSAS-II;
-        PDFgui = apps.PDFgui;
-        VESTA = apps.VESTA;
-
+      apps
+      // {
         default = pkgs.symlinkJoin {
           name = "all-apps";
           paths = builtins.attrValues apps;
