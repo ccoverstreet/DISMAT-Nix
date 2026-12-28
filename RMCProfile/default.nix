@@ -6,6 +6,12 @@ let
     pname = "rmcprofile-files";
     version = "6.7.9";
 
+    meta = {
+      platforms = [
+        "x86_64-linux"
+      ];
+    };
+
     src = pkgs.fetchurl {
       name = "RMCProfile_V6.7.9_Linux_64.tgz";
       url = "https://sourceforge.net/projects/rmcprofile/files/Version_6.7.9/RMCProfile_V6.7.9_Linux_64.tgz/download";
